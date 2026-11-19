@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacyverklaring PluckSnap</title>
+<meta name="description" content="Welke gegevens er bij Section Labs terechtkomen als je PluckSnap gebruikt: geen.">
+<link rel="icon" href="assets/plucksnap-icoon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://plucksnap.section-labs.nl/privacy.html">
+<style>
+  /* Zelfde kleuren als de downloadpagina (index.html). */
+  :root {
+    --bg: #f4f6f7; --surface: #fafbfb; --border: #dde3e6;
+    --text: #3d4a51; --text-h: #18242b; --text-dim: #5c6b73;
+    --accent: #1f6f78;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12181b; --surface: #161d20; --border: #2c373c;
+      --text: #b4c0c6; --text-h: #e6edf0; --text-dim: #7d8b92;
+      --accent: #4fb3bd;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, 'Segoe UI', Roboto, sans-serif;
+  }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  h1, h2 { color: var(--text-h); line-height: 1.2; }
+  header { padding: 22px 0; }
+  .merk { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; font-size: 20px; color: var(--text-h); text-decoration: none; }
+  .merk img { width: 38px; height: 38px; }
+  .merk small { display: block; font-size: 13px; font-weight: 400; color: var(--text-dim); line-height: 1.2; }
+  main { padding: 16px 0 48px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.02em; margin: 0 0 6px; }
+  h2 { font-size: 22px; margin: 40px 0 12px; }
+  .datum { color: var(--text-dim); font-size: 14px; margin: 0 0 24px; }
+  strong { color: var(--text-h); }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .kort { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 6px 22px; }
+  .kort h2 { margin-top: 18px; }
+  .kort ul { padding-left: 18px; }
+  footer { padding: 32px 0 40px; font-size: 14px; color: var(--text-dim); text-align: center; border-top: 1px solid var(--border); }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="merk" href="./">
+      <img src="assets/plucksnap-icoon.svg" alt="">
+      <span>PluckSnap<small>Foto's uit je scan</small></span>
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Privacyverklaring</h1>
+  <!-- Datum bijwerken bij elke wijziging, en in elk geval vlak voor de eerste publicatie. -->
+  <p class="datum">Laatst bijgewerkt: 19 november 2026</p>
+
+  <p>PluckSnap is een programma van Section Labs. Deze verklaring legt uit welke gegevens er bij ons terechtkomen als je PluckSnap gebruikt. Het korte antwoord: geen.</p>
+
+  <div class="kort">
+    <h2>In het kort</h2>
+    <ul>
+      <li><strong>Je scans en foto's blijven op je eigen computer.</strong> PluckSnap verwerkt ze op je eigen computer en slaat de foto's op waar jij kiest. Wij kunnen er niet bij.</li>
+      <li><strong>De app verstuurt niets en haalt niets op.</strong> Ook het herkennen van de stand van een foto gebeurt op je eigen computer; het model daarvoor zit in het installatiebestand.</li>
+      <li><strong>Je hebt geen account nodig.</strong> PluckSnap vraagt niet om je naam of je e-mailadres.</li>
+      <li><strong>Er zit geen reclame of meetsoftware in.</strong> PluckSnap houdt niet bij wat je in de app doet en telt niet mee in een gebruiksstatistiek.</li>
+    </ul>
+  </div>
+
+  <h2>Wie zijn wij</h2>
+  <p>PluckSnap is een hobbyproject van L.H.K. Huijten, onder de naam Section Labs.<br>
+  Contact: <a href="mailto:info@section-labs.nl">info@section-labs.nl</a></p>
+
+  <h2>Wat PluckSnap met je scans doet</h2>
+  <p>Je sleept een scan in PluckSnap. De app zoekt daarin de foto's, zet ze recht, bepaalt hoe ze liggen en slaat ze op als losse bestanden. Dat gebeurt allemaal op je eigen computer. PluckSnap maakt daarvoor geen verbinding met internet, en stuurt je scans, je foto's of iets over je computer nergens heen.</p>
+  <p>Om te herkennen of een foto op zijn kop of op zijn kant ligt, gebruikt PluckSnap het model <a href="https://github.com/duartebarbosadev/deep-image-orientation-detection">deep-image-orientation-detection</a> van Duarte Barbosa (MIT-licentie). Dat model wordt met PluckSnap meegeïnstalleerd en draait op je eigen computer.</p>
+
+  <!-- OPEN, na te gaan door de ontwikkelsessie: het installatieprogramma staat ingesteld op het
+       ophalen van WebView2 als die ontbreekt (webviewInstallMode downloadBootstrapper). Klopt dat,
+       dan hoort hier een alinea over, of komt WebView2 in het installatiebestand zelf. -->
+
+  <h2>Controleren op updates</h2>
+  <p>PluckSnap kijkt niet zelf of er een nieuwe versie is. Een nieuwe versie haal je op de website. Komt er later een updatecontrole in de app, dan passen we deze verklaring aan vóór die versie uitkomt.</p>
+
+  <h2>Een vraag of een fout melden</h2>
+  <p>PluckSnap heeft geen knop om iets naar ons te sturen. Heb je een vraag, een idee of een fout gevonden, dan mail je naar <a href="mailto:info@section-labs.nl">info@section-labs.nl</a>. Wat je ons mailt gebruiken we alleen om je vraag te beantwoorden of het probleem op te lossen. Stuur geen foto's mee die je liever privé houdt; is een voorbeeld nodig, dan vragen we je daar eerst om.</p>
+
+  <h2>De website en downloaden</h2>
+  <p>De websites plucksnap.section-labs.nl en section-labs.nl gebruiken geen cookies en geen bezoekersstatistieken. Ze draaien bij GitHub (GitHub Pages) en worden geleverd via Cloudflare. Zoals bij elke website zien die twee daarbij je IP-adres; GitHub legt het vast voor de beveiliging. Dat valt onder de privacyverklaringen van GitHub en Cloudflare, en wij zien die gegevens niet.</p>
+  <p>Om de nieuwste versie te tonen, vraagt je browser die op bij GitHub, en het installatiebestand download je ook bij GitHub. GitHub telt hoe vaak een bestand is gedownload; dat getal zien wij, maar niet wie het downloadde.</p>
+  <p>GitHub en Cloudflare zijn Amerikaanse bedrijven; de doorgifte naar de Verenigde Staten valt onder het EU-VS-gegevenskader. <strong>Grondslag:</strong> ons gerechtvaardigd belang: de website veilig en werkend aanbieden.</p>
+
+  <h2>PluckSnap steunen</h2>
+  <p>Een bijdrage geef je via bunq.me; daar gelden de voorwaarden van bunq. Wij zien wat bij elke betaling op een bankrekening binnenkomt: het bedrag, de naam en het rekeningnummer van de betaler, en wat je zelf bij de betaling invult, net als bij elke overboeking. We noteren daar niets van. De betaling blijft staan in onze rekeninggeschiedenis bij bunq, zoals bij elke overboeking, en die kunnen we niet verwijderen. <strong>Grondslag:</strong> ons gerechtvaardigd belang: een bijdrage kunnen ontvangen.</p>
+
+  <h2>Geen automatische besluiten</h2>
+  <p>PluckSnap en wij nemen geen automatische besluiten over je en maken geen profiel van je.</p>
+
+  <h2>Je rechten</h2>
+  <p>Via PluckSnap komt er niets van jou bij ons terecht. Van jou bewaren wij alleen wat je ons zelf mailt. Je mag ons vragen dat in te zien, te verbeteren of te verwijderen, het gebruik ervan te beperken, of het als bestand te krijgen. Stuur daarvoor een e-mail naar <a href="mailto:info@section-labs.nl">info@section-labs.nl</a>; binnen een maand handelen we je verzoek af. Een bijdrage via bunq.me blijft staan in onze rekeninggeschiedenis bij de bank; die kunnen we niet verwijderen.</p>
+  <p>Vind je dat we niet goed met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://autoriteitpersoonsgegevens.nl">Autoriteit Persoonsgegevens</a>.</p>
+
+  <h2>Wijzigingen</h2>
+  <p>Verandert er iets aan wat PluckSnap verstuurt of ophaalt, dan passen we deze verklaring aan vóór die versie uitkomt.</p>
+</main>
+
+<footer>
+  <div class="wrap">PluckSnap wordt gemaakt door Section Labs · <a href="./">plucksnap.section-labs.nl</a> · <a href="mailto:info@section-labs.nl">info@section-labs.nl</a></div>
+</footer>
+
+</body>
+</html>
