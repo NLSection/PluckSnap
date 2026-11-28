@@ -63,7 +63,7 @@
 <main class="wrap">
   <h1>Privacyverklaring</h1>
   <!-- Datum bijwerken bij elke wijziging, en in elk geval vlak voor de eerste publicatie. -->
-  <p class="datum">Laatst bijgewerkt: 28 november 2026</p>
+  <p class="datum">Laatst bijgewerkt: 29 november 2026</p>
 
   <p>PluckSnap is een programma van Section Labs. Deze verklaring legt uit welke gegevens er bij ons terechtkomen als je PluckSnap gebruikt. Het korte antwoord: alleen wat je ons zelf stuurt.</p>
 
@@ -72,7 +72,7 @@
     <ul>
       <li><strong>Je scans en foto's blijven op je eigen computer.</strong> PluckSnap verwerkt ze op je eigen computer en slaat de foto's op waar jij kiest. Wij kunnen er niet bij.</li>
       <li><strong>De app haalt niets op en verstuurt alleen wat jij zelf verstuurt</strong> met <em>Feedback sturen</em>. Het herkennen van de stand van een foto en het afbakenen bij Gebied zoeken gebeuren op je eigen computer; de modellen daarvoor zitten in het installatiebestand.</li>
-      <li><strong>Je hebt geen account nodig.</strong> PluckSnap vraagt niet om je naam of je e-mailadres.</li>
+      <li><strong>Je hebt geen account nodig.</strong> PluckSnap vraagt niet om je naam; je e-mailadres alleen als je bij feedback een antwoord wilt.</li>
       <li><strong>Er zit geen reclame of meetsoftware in.</strong> PluckSnap houdt niet bij wat je in de app doet en telt niet mee in een gebruiksstatistiek.</li>
     </ul>
   </div>
@@ -87,9 +87,8 @@
   <p>Trek je bij Gebied zoeken een vak om een foto, dan bakent PluckSnap die af met het model <a href="https://github.com/ChaoningZhang/MobileSAM">MobileSAM</a> (Apache-2.0-licentie). Ook dat model wordt meegeïnstalleerd en draait op je eigen computer.</p>
   <p>Scan je vanuit PluckSnap, dan praat de app via Windows met je scanner. Staat de scanner in je netwerk, dan gaat de scan over je eigen netwerk naar je computer, net als bij elk ander scanprogramma. Er gaat niets naar internet.</p>
 
-  <!-- OPEN, na te gaan door de ontwikkelsessie: het installatieprogramma staat ingesteld op het
-       ophalen van WebView2 als die ontbreekt (webviewInstallMode downloadBootstrapper). Klopt dat,
-       dan hoort hier een alinea over, of komt WebView2 in het installatiebestand zelf. -->
+  <h2>Logboek met foutmeldingen</h2>
+  <p>Gaat er iets mis, dan zet PluckSnap de foutmelding in een klein logboek op je eigen computer (in de map met de gegevens van de app; hooguit 1 MB, daarna gaan de oudste regels weg). Mappen en bestandsnamen haalt PluckSnap er vooraf uit. Het logboek gaat nergens heen: met <em>Logboek</em> in <em>Over PluckSnap</em> zie je het in Verkenner, en alleen als je het zelf bij feedback voegt, krijgen wij het te zien.</p>
 
   <h2>Controleren op updates</h2>
   <p>PluckSnap kijkt niet zelf of er een nieuwe versie is. Een nieuwe versie haal je op de website. Komt er later een updatecontrole in de app, dan passen we deze verklaring aan vóór die versie uitkomt.</p>
@@ -106,7 +105,7 @@
     <li>een schermafbeelding of een korte opname (hooguit 20 seconden) van het PluckSnap-venster, alleen als je die zelf maakt.</li>
   </ul>
 
-  <p><strong>Schermafbeeldingen en opnames:</strong> daarop staat alleen het PluckSnap-venster, niets anders van je scherm. PluckSnap schermt je foto's (het overzicht van de scan, de kaartjes en de voorbeelden) vanzelf af voordat je iets verstuurt. Je ziet het resultaat eerst, en je kunt zelf meer afschermen of alleen een deel meesturen. Toon je een foto, of kies je <em>Alle foto's tonen</em>, dan gaat die zichtbaar mee. Kijk dus altijd even wat je verstuurt.</p>
+  <p><strong>Schermafbeeldingen en opnames:</strong> daarop staat alleen het PluckSnap-venster, niets anders van je scherm. PluckSnap schermt je foto's (het overzicht van de scan, de kaartjes en de voorbeelden) en de namen van je bestanden en mappen vanzelf af voordat je iets verstuurt. Je ziet het resultaat eerst, en je kunt zelf meer afschermen of alleen een deel meesturen. Toon je een foto of een naam, of kies je <em>Alles tonen</em>, dan gaat die zichtbaar mee. Kijk dus altijd even wat je verstuurt.</p>
   <p>Met <em>Bekijk wat er meegaat</em> zie je het bericht voordat je het verstuurt. Feedback sturen is vrijwillig, en je e-mailadres invullen ook. Zonder e-mailadres kunnen we je alleen geen antwoord sturen. Je kunt ons ook gewoon mailen op <a href="mailto:info@section-labs.nl">info@section-labs.nl</a>.</p>
 
   <p><strong>Hoe het bij ons komt:</strong> je bericht gaat via een doorstuurpunt bij Cloudflare en de verzenddienst Resend als e-mail naar ons postvak bij Zoho. Die drie bedrijven verwerken je bericht dus onderweg of bewaren het voor ons. Met alle drie hebben we een verwerkersovereenkomst.</p>
@@ -123,7 +122,7 @@
 
   <h2>De website en downloaden</h2>
   <p>De websites plucksnap.section-labs.nl en section-labs.nl gebruiken geen cookies en geen bezoekersstatistieken. Ze draaien bij GitHub (GitHub Pages) en worden geleverd via Cloudflare. Zoals bij elke website zien die twee daarbij je IP-adres; GitHub legt het vast voor de beveiliging. Dat valt onder de privacyverklaringen van GitHub en Cloudflare, en wij zien die gegevens niet.</p>
-  <p>Om de nieuwste versie te tonen, vraagt je browser die op bij GitHub, en het installatiebestand download je ook bij GitHub. GitHub telt hoe vaak een bestand is gedownload; dat getal zien wij, maar niet wie het downloadde.</p>
+  <p>Om de nieuwste versie te tonen, vraagt je browser die op bij GitHub, en het installatiebestand download je ook bij GitHub. GitHub telt hoe vaak een bestand is gedownload; dat getal zien wij, maar niet wie het downloadde. Ontbreekt op je computer WebView2, het onderdeel van Microsoft waarmee PluckSnap zijn venster toont, dan haalt het installatieprogramma dat bij het installeren op bij Microsoft.</p>
   <p>GitHub en Cloudflare zijn Amerikaanse bedrijven; de doorgifte naar de Verenigde Staten valt onder het EU-VS-gegevenskader. <strong>Grondslag:</strong> ons gerechtvaardigd belang: de website veilig en werkend aanbieden.</p>
 
   <h2>PluckSnap steunen</h2>

@@ -67,15 +67,21 @@ PluckSnap werkt zichzelf nog niet bij. Een nieuwe versie haal je hier.
 ## Je foto's blijven bij jou
 
 De app haalt niets op en verstuurt alleen feedback die je zelf verstuurt. Geen
-account, geen cloud. Het model
-dat herkent hoe een foto ligt, zit in het installatiebestand en draait op je
-eigen computer. Zie de [privacyverklaring](https://plucksnap.section-labs.nl/privacy.html).
+account, geen cloud. De modellen die herkennen hoe een foto ligt en waar hij
+ophoudt, zitten in het installatiebestand en draaien op je eigen computer.
+Zie de [privacyverklaring](https://plucksnap.section-labs.nl/privacy.html).
 
 ## Bronnen
 
 Het herkennen van de stand van een foto gebeurt met het model
 [deep-image-orientation-detection](https://github.com/duartebarbosadev/deep-image-orientation-detection)
-van Duarte Barbosa, onder de MIT-licentie.
+van Duarte Barbosa, onder de MIT-licentie. Het afbakenen bij Gebied zoeken
+gebeurt met [MobileSAM](https://github.com/ChaoningZhang/MobileSAM) van Chaoning
+Zhang e.a. en de maskerdecoder van
+[Segment Anything](https://github.com/facebookresearch/segment-anything) van Meta
+AI Research, in de ONNX-versie van
+[Viet-Anh Nguyen](https://huggingface.co/vietanhdev/segment-anything-onnx-models),
+alle onder de Apache-2.0-licentie.
 
 ---
 
