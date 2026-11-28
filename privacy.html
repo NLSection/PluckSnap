@@ -63,7 +63,7 @@
 <main class="wrap">
   <h1>Privacyverklaring</h1>
   <!-- Datum bijwerken bij elke wijziging, en in elk geval vlak voor de eerste publicatie. -->
-  <p class="datum">Laatst bijgewerkt: 19 november 2026</p>
+  <p class="datum">Laatst bijgewerkt: 28 november 2026</p>
 
   <p>PluckSnap is een programma van Section Labs. Deze verklaring legt uit welke gegevens er bij ons terechtkomen als je PluckSnap gebruikt. Het korte antwoord: geen.</p>
 
@@ -71,7 +71,7 @@
     <h2>In het kort</h2>
     <ul>
       <li><strong>Je scans en foto's blijven op je eigen computer.</strong> PluckSnap verwerkt ze op je eigen computer en slaat de foto's op waar jij kiest. Wij kunnen er niet bij.</li>
-      <li><strong>De app verstuurt niets en haalt niets op.</strong> Ook het herkennen van de stand van een foto gebeurt op je eigen computer; het model daarvoor zit in het installatiebestand.</li>
+      <li><strong>De app verstuurt niets en haalt niets op.</strong> Ook het herkennen van de stand van een foto en het afbakenen bij Gebied zoeken gebeuren op je eigen computer; de modellen daarvoor zitten in het installatiebestand.</li>
       <li><strong>Je hebt geen account nodig.</strong> PluckSnap vraagt niet om je naam of je e-mailadres.</li>
       <li><strong>Er zit geen reclame of meetsoftware in.</strong> PluckSnap houdt niet bij wat je in de app doet en telt niet mee in een gebruiksstatistiek.</li>
     </ul>
@@ -82,8 +82,10 @@
   Contact: <a href="mailto:info@section-labs.nl">info@section-labs.nl</a></p>
 
   <h2>Wat PluckSnap met je scans doet</h2>
-  <p>Je sleept een scan in PluckSnap. De app zoekt daarin de foto's, zet ze recht, bepaalt hoe ze liggen en slaat ze op als losse bestanden. Dat gebeurt allemaal op je eigen computer. PluckSnap maakt daarvoor geen verbinding met internet, en stuurt je scans, je foto's of iets over je computer nergens heen.</p>
+  <p>Je sleept een scan in PluckSnap of scant vanuit de app. De app zoekt daarin de foto's, zet ze recht, bepaalt hoe ze liggen en slaat ze op als losse bestanden. Dat gebeurt allemaal op je eigen computer. PluckSnap maakt daarvoor geen verbinding met internet, en stuurt je scans, je foto's of iets over je computer nergens heen.</p>
   <p>Om te herkennen of een foto op zijn kop of op zijn kant ligt, gebruikt PluckSnap het model <a href="https://github.com/duartebarbosadev/deep-image-orientation-detection">deep-image-orientation-detection</a> van Duarte Barbosa (MIT-licentie). Dat model wordt met PluckSnap meegeïnstalleerd en draait op je eigen computer.</p>
+  <p>Trek je bij Gebied zoeken een vak om een foto, dan bakent PluckSnap die af met het model <a href="https://github.com/ChaoningZhang/MobileSAM">MobileSAM</a> (Apache-2.0-licentie). Ook dat model wordt meegeïnstalleerd en draait op je eigen computer.</p>
+  <p>Scan je vanuit PluckSnap, dan praat de app via Windows met je scanner. Staat de scanner in je netwerk, dan gaat de scan over je eigen netwerk naar je computer, net als bij elk ander scanprogramma. Er gaat niets naar internet.</p>
 
   <!-- OPEN, na te gaan door de ontwikkelsessie: het installatieprogramma staat ingesteld op het
        ophalen van WebView2 als die ontbreekt (webviewInstallMode downloadBootstrapper). Klopt dat,

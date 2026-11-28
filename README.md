@@ -9,16 +9,15 @@ eigen computer.
 
 **[Download PluckSnap voor Windows](https://plucksnap.section-labs.nl)** · gratis, geen account nodig
 
-<!-- BEELD: assets/scan-met-kaders.png, de scan groot in de app met kaders om de gevonden foto's.
-![Een scan in PluckSnap, met kaders om de gevonden foto's](assets/scan-met-kaders.png)
--->
+![Een scan met zes foto's in PluckSnap, met een kader om elke gevonden foto](assets/scan.png)
 
 ---
 
 ## Zo werkt het
 
 1. **Neerleggen en scannen.** Leg zoveel foto's op de glasplaat als er passen en
-   scan de hele plaat naar één bestand.
+   scan de hele plaat: vanuit PluckSnap zelf, of met je eigen scanprogramma naar
+   één bestand.
 2. **Inslepen.** Sleep de scan in PluckSnap. De app zoekt de foto's, zet scheve
    foto's recht en draait foto's die op hun kop of op hun kant liggen. Twijfelt de
    app hoe een foto ligt, dan vraagt hij je even te kijken.
@@ -35,6 +34,12 @@ eigen computer.
   bestandsnaam.
 - **Elke foto een eigen PNG:** scan je in 16 bit, dan blijft de foto 16 bit.
 - **Leest** scans in JPEG, PNG, TIFF, BMP en WebP.
+- **Scannen vanuit de app:** met één klik, of doorlopend: om de zoveel seconden
+  een nieuwe scan, zodat jij alleen de foto's hoeft om te leggen.
+- **Gebied zoeken:** is een foto niet gevonden, trek er dan een vak omheen en
+  PluckSnap bakent hem precies af.
+- **Per pagina goedkeuren:** alleen goedgekeurde pagina's gaan mee bij het
+  opslaan; je werk bewaar je als project.
 
 ## Tips voor een goede scan
 
@@ -47,7 +52,7 @@ eigen computer.
 
 Haal de nieuwste versie op bij [Releases](../../releases) of op
 [plucksnap.section-labs.nl](https://plucksnap.section-labs.nl). PluckSnap is er
-alleen voor Windows; het installatiebestand is ongeveer 82 MB.
+alleen voor Windows; het installatiebestand is ongeveer 115 MB.
 
 PluckSnap is nog niet ondertekend met een codecertificaat. Windows waarschuwt
 daarom bij het installeren. Verschijnt er een blauw scherm met *Windows heeft uw
