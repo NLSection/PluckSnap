@@ -3,8 +3,8 @@
 **Een glasplaat vol foto's, in één keer gescand.**
 
 PluckSnap haalt losse foto's uit een scan van de glasplaat van je scanner. Leg
-meerdere foto's tegelijk neer, scan de hele plaat naar één bestand en sleep dat
-in PluckSnap. Elke foto komt er los, recht en goed om uit. Alles gebeurt op je
+meerdere foto's tegelijk neer en scan de hele plaat vanuit PluckSnap, of sleep
+een scan die je al hebt erin. Elke foto komt er los, recht en goed om uit. Alles gebeurt op je
 eigen computer.
 
 **[Download PluckSnap voor Windows](https://plucksnap.section-labs.nl)** · gratis, geen account nodig
@@ -16,11 +16,12 @@ eigen computer.
 ## Zo werkt het
 
 1. **Neerleggen en scannen.** Leg zoveel foto's op de glasplaat als er passen en
-   scan de hele plaat: vanuit PluckSnap zelf, of met je eigen scanprogramma naar
-   één bestand.
-2. **Inslepen.** Sleep de scan in PluckSnap. De app zoekt de foto's, zet scheve
+   klik in PluckSnap op *Scan*. Of laat PluckSnap doorlopend scannen terwijl jij
+   de foto's omlegt.
+2. **Rechtzetten.** PluckSnap zoekt de foto's, zet scheve
    foto's recht en draait foto's die op hun kop of op hun kant liggen. Twijfelt de
-   app hoe een foto ligt, dan vraagt hij je even te kijken.
+   app hoe een foto ligt, dan vraagt hij je even te kijken. Heb je al scans? Sleep
+   ze in PluckSnap.
 3. **Nakijken en opslaan.** Je ziet de scan groot, met een kader om elke foto.
    Klopt het, dan slaat PluckSnap elke foto op als los bestand.
 
