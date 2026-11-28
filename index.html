@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PluckSnap, foto's uit je scan</title>
-<meta name="description" content="PluckSnap haalt losse foto's uit een scan van de glasplaat van je scanner. Leg er meerdere tegelijk neer, scan één keer, en PluckSnap zet ze recht, draait ze goed om en slaat ze op. Gratis, voor Windows, en alles blijft op je eigen computer.">
+<title>PluckSnap: meerdere foto's tegelijk scannen en los opslaan</title>
+<meta name="description" content="Oude foto's digitaliseren zonder ze één voor één te scannen: PluckSnap knipt meerdere foto's los uit één scan, zet ze recht en slaat ze apart op. Gratis, voor Windows.">
 <link rel="icon" href="assets/plucksnap-icoon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/plucksnap-icoon.png">
 <link rel="canonical" href="https://plucksnap.section-labs.nl/">
@@ -20,6 +20,26 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Een scan met zes foto's in PluckSnap, met een kader om elke gevonden foto">
 <meta name="twitter:card" content="summary_large_image">
+<!-- Gestructureerde gegevens voor zoekmachines: dit is een gratis app voor Windows. Geen versienummer
+     (dat zou na elke uitgave verouderen) en geen beoordelingen. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PluckSnap",
+  "description": "Haalt losse foto's uit een scan van de glasplaat: meerdere foto's tegelijk scannen, rechtzetten, goed om draaien en elke foto apart opslaan als PNG.",
+  "url": "https://plucksnap.section-labs.nl/",
+  "downloadUrl": "https://github.com/NLSection/PluckSnap/releases/latest",
+  "image": "https://plucksnap.section-labs.nl/assets/scan.png",
+  "screenshot": "https://plucksnap.section-labs.nl/assets/scan.png",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows",
+  "inLanguage": "nl",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "publisher": { "@type": "Organization", "name": "Section Labs", "url": "https://section-labs.nl/" }
+}
+</script>
 <style>
   /* Opbouw en vormen van de FBS-pagina (fbs.section-labs.nl); kleuren uit PluckSnap zelf
      (src/style.css en het app-icoon). Net als de app: licht is de standaard, donker volgt het systeem. */
@@ -226,7 +246,7 @@
 <main>
   <div class="wrap held">
     <h1>Een glasplaat vol foto's,<br>in één keer gescand.</h1>
-    <p>PluckSnap haalt losse foto's uit een scan. Leg meerdere foto's tegelijk op je scanner en scan de hele plaat vanuit PluckSnap, of sleep een scan die je al hebt erin. Elke foto komt er los, recht en goed om uit. Alles gebeurt op je eigen computer.</p>
+    <p>Oude foto's digitaliseren zonder ze één voor één te scannen. PluckSnap haalt losse foto's uit een scan. Leg meerdere foto's tegelijk op je scanner en scan de hele plaat vanuit PluckSnap, of sleep een scan die je al hebt erin. Elke foto komt er los, recht en goed om uit. Alles gebeurt op je eigen computer.</p>
     <div class="knoppen">
       <a class="knop knop-hoofd dl-knop" id="dl-windows" href="https://github.com/NLSection/PluckSnap/releases/latest"><span class="knop-regel"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623"/></svg>Download voor Windows</span><span class="knop-versie"></span></a>
       <a class="knop knop-bij" href="#wat">Hoe werkt het?</a>
