@@ -66,7 +66,8 @@ PluckSnap werkt zichzelf nog niet bij. Een nieuwe versie haal je hier.
 
 ## Je foto's blijven bij jou
 
-De app verstuurt niets en haalt niets op. Geen account, geen cloud. Het model
+De app haalt niets op en verstuurt alleen feedback die je zelf verstuurt. Geen
+account, geen cloud. Het model
 dat herkent hoe een foto ligt, zit in het installatiebestand en draait op je
 eigen computer. Zie de [privacyverklaring](https://plucksnap.section-labs.nl/privacy.html).
 
